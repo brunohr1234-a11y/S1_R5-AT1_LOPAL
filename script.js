@@ -1,13 +1,24 @@
-// 1. Pede o número com a frase que você pediu
-let numero = Number(prompt("Escreva um número de 1 a 10 para multiplicar"));
+let opçao
+do {
+    opçao = Number(prompt("escolha uma opção:\n" +
+        "1 - Inserir produto\n" +
+        "2 - Listar produtos\n" +
+        "3 - Sair"
+    ));
 
-// 2. Cria o "baú" de texto começando com a frase inicial que você quer
-let resultadoFinal = "O resultado da multiplicação é:\n";
+switch (opcao) {
+        case 1:
+            alert("Inserir produto");
+            break;
+        case 2:
+            alert("Listar produtos");
+            break;
+        case 3:
+           
+            break;
+        default:
+            alert("Opção inválida");
+            break;
+    
 
-// 3. O loop calcula e vai grudando linha por linha no baú
-for (let i = 1; i <= 10; i++) {
-    resultadoFinal = resultadoFinal + `${numero} x ${i} = ${numero * i}\n`;
-}
-
-// 4. Mostra a mensagem completa de uma vez só na tela
-alert(resultadoFinal);
+}} while (opcao !== 3);
