@@ -1,24 +1,16 @@
-let opçao
-do {
-    opçao = Number(prompt("escolha uma opção:\n" +
-        "1 - Inserir produto\n" +
-        "2 - Listar produtos\n" +
-        "3 - Sair"
-    ));
+let soma = 0
+let contador = 0
+let numero
 
-switch (opcao) {
-        case 1:
-            alert("Inserir produto");
-            break;
-        case 2:
-            alert("Listar produtos");
-            break;
-        case 3:
-           
-            break;
-        default:
-            alert("Opção inválida");
-            break;
-    
+while (true) {
+    numero = Number(prompt("digite um numero (0 para parar):"));
 
-}} while (opcao !== 3);
+    if(numero === 0) {
+        break;
+    }
+
+    soma =+ numero;
+    contador++
+}
+
+alert("soma dos numeros: "+ soma +  "\nQuantidade de numeros digitados:" + contador)
